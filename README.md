@@ -23,7 +23,22 @@ How do discounts affect profit?
 How have sales changed over time?
 
 Key Findings
-Technology generated the highest revenue.
-High discounts reduced profitability.
-A small number of customers generated a large percentage of sales.
-Western region produced the highest profit.
+
+REGIONAL PERFORMANCE
+West accounts for approximately 31.6% of total sales, making it the highest-revenue region.
+
+
+CATEGORY PROFITABILITY
+Technology generates approximately half of the company's total profit.
+
+
+UNDERPERFORMING CATEGORY
+Furniture contributes only 6.4% of total profit, warranting further investigation into costs and pricing.
+
+
+DISCOUNT STRATEGY
+Higher discounts appear to be associated with more unprofitable transaction lines.
+
+
+SEASONALITY
+November generates the highest combined monthly sales across the dataset.
