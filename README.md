@@ -11,9 +11,8 @@ An end-to-end retail analytics project examining nearly 10,000 transaction lines
 
 ## Interactive Dashboard
 
-![Superstore Dashboard](images/dashboard.png)
+[Download Tableau Dashboard](tableau/superstore_dashboard.twbx)
 
-[View Interactive Tableau Dashboard](PASTE_TABLEAU_PUBLIC_LINK_HERE)
 
 ## Key Performance Indicators
 
