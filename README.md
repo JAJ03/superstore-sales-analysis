@@ -1,115 +1,87 @@
+# Superstore | Sales & Profitability Analysis
 
-# Superstore Sales & Profitability Analysis
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
 ## Project Overview
 
-This project analyzes retail sales data from 2014–2017 using SQL and Tableau to evaluate sales performance, profitability, regional trends, and the relationship between discounts and profit.
+An end-to-end retail analytics project examining nearly 10,000 transaction lines from 2014–2017 to identify sales trends, profitability drivers, regional performance, and discounting opportunities.
 
-The objective is to identify meaningful business insights and develop an interactive dashboard that supports data-driven decision-making.
-
-## Tools & Technologies
-
-- SQL — Data exploration, transformation, and analysis
-- Tableau — Interactive dashboard and data visualization
-- Excel / CSV — Dataset management
-- GitHub — Project documentation and version control
-
-## Business Objectives
-
-- Evaluate overall sales and profitability.
-- Identify the highest-performing regions and product categories.
-- Analyze seasonal sales patterns.
-- Evaluate the relationship between discounting and profitability.
-- Identify potential opportunities to improve business performance.
-
-## SQL Analysis
-
-SQL was used to explore and analyze the Superstore dataset using techniques including:
-
-- Aggregate functions
-- JOINs
-- CASE statements
-- Common Table Expressions (CTEs)
-- Window functions
-- GROUP BY and ORDER BY
-- Calculated business metrics
-
-## Key Performance Indicators
-
-| Metric | Value |
-|--------|-------|
-| Total Sales | $2,297,201 |
-| Total Profit | $286,398 |
-| Profit Margin | 12.47% |
-| Total Orders | 5,009 |
-
-## Tableau Dashboard
-
-The interactive dashboard provides an overview of sales and profitability through the following visualizations:
-
-- Monthly Sales Seasonality
-- Sales by Region
-- Profit by Category
-- Sales by State
-- Discount vs. Profit
-
-Interactive filters allow users to analyze performance by year, region, and product category. All visualizations and KPI cards dynamically update based on the selected filters.
-
-
-## Interactive Tableau Dashboard
+## Interactive Dashboard
 
 ![Superstore Dashboard](images/dashboard.png)
 
+[View Interactive Tableau Dashboard](PASTE_TABLEAU_PUBLIC_LINK_HERE)
+
+## Key Performance Indicators
+
+| Metric | Result |
+|---|---:|
+| Total Sales | $2.30M |
+| Total Profit | $286.4K |
+| Profit Margin | 12.47% |
+| Total Orders | 5,009 |
+
+## Project Workflow
+
+1. **Excel** — Data cleaning and preparation.
+2. **SQLite** — Relational database management.
+3. **SQL** — Data transformation, aggregation, and analysis.
+4. **Tableau** — Interactive dashboard development and visualization.
+
+## SQL Analysis
+
+Analytical techniques include:
+
+- Common Table Expressions (CTEs)
+- Window functions (RANK, ROW_NUMBER, LAG)
+- Aggregate functions
+- CASE statements
+- Data validation
+- Business KPI calculations
+
+[View SQL Queries](sql/analysis_queries.sql)
+
+The SQL scripts were reconstructed during portfolio documentation.
+
+## Key Findings
+
+- **Regional Performance:** The West generated approximately $725.5K in sales, accounting for 31.6% of total revenue.
+- **Category Profitability:** Technology contributed approximately 50.8% of total profit.
+- **Furniture Performance:** Furniture accounted for only 6.4% of total profit.
+- **Discount Analysis:** Higher discounts appear to be associated with increased profitability risk.
+- **Seasonality:** November generated the highest combined monthly sales.
 
 ## Data Validation
 
-During dashboard development, aggregation methods were reviewed to ensure business metrics were accurately represented.
-
-- Profit margin was calculated by dividing total profit by total sales rather than summing individual transaction margins.
-- Total orders were calculated using distinct order IDs to prevent duplicate counting.
-- Discount percentages were analyzed at the transaction-line level rather than summed across transactions.
-- Interactive filters were tested to confirm that dashboard metrics updated correctly.
-
-## Key Business Findings
-
-### Regional Performance
-
-The West region generated approximately $725.5K in sales, accounting for 31.6% of total revenue and making it the highest-performing region by sales.
-
-### Category Profitability
-
-Technology generated approximately $145.5K in profit, representing 50.8% of total profit.
-
-Furniture generated only $18.5K in profit, accounting for approximately 6.4% of total profit.
-
-### Discount Impact
-
-Higher discount percentages appear to be associated with negative profitability. Transactions with substantial discounts frequently generate losses, highlighting a potential opportunity to review discounting strategies.
-
-### Sales Seasonality
-
-November generated the highest combined monthly sales across the analyzed period, suggesting stronger demand toward the end of the calendar year.
+- Calculated overall profit margin using total profit divided by total sales.
+- Used distinct order IDs to prevent duplicate order counting.
+- Analyzed discounts at the transaction-line level rather than summing percentages.
+- Tested dashboard filters to ensure consistent KPI calculations.
 
 ## Business Recommendations
 
-- Investigate furniture pricing, costs, and discounting practices to identify opportunities to improve profitability.
-- Review discount policies to reduce unprofitable transactions.
-- Prioritize inventory and promotional planning ahead of high-demand months.
-- Investigate opportunities to improve sales performance in lower-revenue regions.
+- Investigate furniture pricing, costs, and profitability.
+- Review discounting practices to reduce unprofitable transactions.
+- Align inventory planning with seasonal demand.
+- Evaluate opportunities for growth in lower-performing regions.
 
-## Skills Demonstrated
+## Repository Structure
 
-- SQL querying and data analysis
-- Data validation and aggregation
-- Business intelligence
-- KPI development
-- Interactive dashboard design
-- Business problem-solving
-- Data storytelling
+| Folder | Contents |
+|---|---|
+| [data](data/) | Cleaned and transformed datasets |
+| [sql](sql/) | SQL analysis scripts |
+| [results](results/) | Exported analytical results |
+| [tableau](tableau/) | Packaged Tableau workbook |
+| [images](images/) | Dashboard preview |
 
 ## Author
 
-Jack Jaent
+**Jack Jaent**
 
-B.S. Information and Decision Sciences  
+B.S. Information and Decision Sciences
+
 University of Illinois Chicago
