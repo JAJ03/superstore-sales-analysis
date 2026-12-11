@@ -9,11 +9,6 @@
 
 An end-to-end retail analytics project examining nearly 10,000 transaction lines from 2014–2017 to identify sales trends, profitability drivers, regional performance, and discounting opportunities.
 
-## Interactive Dashboard
-
-[Download Tableau Dashboard](superstore_complete.twbx)
-
-
 ## Key Performance Indicators
 
 | Metric | Result |
