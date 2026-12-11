@@ -55,7 +55,11 @@ The interactive dashboard provides an overview of sales and profitability throug
 
 Interactive filters allow users to analyze performance by year, region, and product category. All visualizations and KPI cards dynamically update based on the selected filters.
 
+
+## Interactive Tableau Dashboard
+
 ![Superstore Dashboard](images/dashboard.png)
+
 
 ## Data Validation
 
